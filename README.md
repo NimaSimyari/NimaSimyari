@@ -50,9 +50,7 @@ I am particularly interested in rigorous scientific experimentation, reproducibl
 * **Large Language Models (LLMs)**
 * **Retrieval-Augmented Generation (RAG)**
 * **Reinforcement Learning (RL)**
-* **Multi-Agent Reinforcement Learning (MARL)**
-* **Autonomous and Intelligent Systems**
-* **Time Series Forecasting**
+
 
 ---
 
