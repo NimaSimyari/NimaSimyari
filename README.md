@@ -67,21 +67,6 @@ Current research areas:
 
 ---
 
-## Publications
-
-### 2026
-
-**Quality-Aware Multi-Horizon Forecasting of Savona Campus Load**
-
-Nima Simyari
-
-*14th Machine Intelligence and Digital Interaction Conference (MIDI 2026), Warsaw, Poland.*
-
-**Status:** Accepted for publication in the conference proceedings. Formal publication is expected in 2027.
-
-[ResearchGate](https://www.researchgate.net/publication/419241131_Quality-Aware_Multi-Horizon_Forecasting_of_Savona_Campus_Load) | [Conference Website](https://midi2026.opi.org.pl/)
-
----
 
 ## Academic Background
 
